@@ -91,6 +91,12 @@ a.item:hover h3{color:var(--a)}a.item:hover h3 .ar{transform:translateX(4px);col
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .chips span{font-size:12px;color:var(--a);background:var(--a2);padding:3px 11px;border-radius:999px;font-weight:500}
 .chips.n span{color:var(--t2);background:var(--card);border:1px solid var(--line)}
+/* contact tiles with icons */
+.cc{display:flex;gap:16px;align-items:flex-start}
+.cc .ico{flex:0 0 42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--a2);color:var(--a);border:1px solid rgba(143,211,199,.25);transition:background .2s,color .2s}
+.cc .ico svg{width:20px;height:20px}
+.cc:hover .ico{background:var(--a);color:#0b0f17}
+.cc h3{word-break:break-word}
 /* grid cards */
 .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 .cards.c3{grid-template-columns:repeat(3,1fr)}
@@ -174,7 +180,7 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);display
 <aside class="side">
   <a class="me" href="index.html"><img src="assets/avatar.jpg" alt="Raghuveer Singh Chouhan"><div><b>@bot2root</b><span>bot2root.com</span></div></a>
   <h1>Raghuveer Singh Chouhan</h1>
-  <div class="role">Red Team Engineer</div>
+  <div class="role">Red Team Engineer · Web Pentester</div>
   <p class="tag">I break web apps, APIs and AI systems on purpose, and turn what I learn into free lessons.</p>
   <span class="status"><i></i>open to engagements</span>
   <ul class="nav"><li><a href="index.html" class=""><span>./</span>home</a></li><li><a href="about.html" class=""><span>./</span>about</a></li><li><a href="red-team.html" class=""><span>./</span>red-team</a></li><li><a href="pentest.html" class=""><span>./</span>pentest</a></li><li><a href="ai-security.html" class=""><span>./</span>ai-security</a></li><li><a href="learn.html" class=""><span>./</span>learn</a></li><li><a href="contact.html" class="on"><span>./</span>contact</a></li></ul>
@@ -185,22 +191,24 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);display
 
 <div class="crumb">~/contact <span>$</span></div>
 <h2 class="hero">Let's talk about <em>your</em> security.</h2>
-<p class="lead">Pentests, red team engagements, AI security reviews, brand collaborations, talks and workshops.</p>
-<section style="margin-top:56px"><h2 class="sec">send a message</h2><p class="sub">This opens your email app with the details filled in.</p>
+<p class="lead">Web pentests, red team engagements, AI security reviews, brand collaborations, talks and workshops.</p>
+<section style="margin-top:56px"><h2 class="sec">direct</h2><p class="sub">Pick whichever is easiest for you.</p>
+<div class="cards">
+<a class="card cc" href="mailto:contact@bot2root.com"><span class="ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg></span><div><span class="lab">email · business</span><h3>contact@bot2root.com</h3><p>Engagements and business enquiries.</p></div></a>
+<a class="card cc" href="mailto:shr3e.infosec24@gmail.com"><span class="ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg></span><div><span class="lab">email · personal</span><h3>shr3e.infosec24@gmail.com</h3><p>Questions, collaborations and everything else.</p></div></a>
+<a class="card cc" href="https://www.linkedin.com/in/bot2root/"><span class="ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11Z"/></svg></span><div><span class="lab">linkedin</span><h3>in/bot2root</h3><p>Professional updates and messages.</p></div></a>
+<a class="card cc" href="https://www.instagram.com/bot2root"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></span><div><span class="lab">instagram</span><h3>@bot2root</h3><p>DMs for quick questions.</p></div></a>
+<a class="card cc" href="https://www.youtube.com/@Bot2Root"><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.8 15.1V8.9l5.4 3.1-5.4 3.1Z"/></svg></span><div><span class="lab">youtube</span><h3>@Bot2Root</h3><p>Comment on any video.</p></div></a>
+<a class="card cc" href="https://github.com/Bot2Root24"><span class="ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></span><div><span class="lab">github</span><h3>Bot2Root24</h3><p>CTF labs and resources.</p></div></a>
+</div></section>
+<section><h2 class="sec">send a message</h2><p class="sub">This opens your email app with the details filled in.</p>
 <form data-mail>
 <div><label for="n">name</label><input id="n" name="name" required></div>
 <div><label for="em">email</label><input id="em" name="email" type="email" required></div>
-<div class="full"><label for="ty">topic</label><select id="ty" name="type"><option>Penetration test</option><option>Red team engagement</option><option>AI security review</option><option>Collaboration</option><option>Talk or workshop</option><option>Other</option></select></div>
+<div class="full"><label for="ty">topic</label><select id="ty" name="type"><option>Web penetration test</option><option>Penetration test (network / API)</option><option>Red team engagement</option><option>AI security review</option><option>Collaboration</option><option>Talk or workshop</option><option>Other</option></select></div>
 <div class="full"><label for="ms">message</label><textarea id="ms" name="message" required placeholder="What would you like to test or build together?"></textarea></div>
 <div class="full"><button class="btn p" type="submit" style="cursor:pointer">Send message →</button></div>
 </form></section>
-<section><h2 class="sec">direct</h2><p class="sub"></p>
-<div class="cards">
-<a class="card" href="mailto:contact@bot2root.com"><span class="lab">email</span><h3>contact@bot2root.com</h3><p>Best for engagements and business.</p></a>
-<a class="card" href="https://www.linkedin.com/in/bot2root/"><span class="lab">linkedin</span><h3>in/bot2root</h3><p>Professional updates and messages.</p></a>
-<a class="card" href="https://www.instagram.com/bot2root"><span class="lab">instagram</span><h3>@bot2root</h3><p>DMs for quick questions.</p></a>
-<a class="card" href="https://www.youtube.com/@Bot2Root"><span class="lab">youtube</span><h3>@Bot2Root</h3><p>Comment on any video.</p></a>
-</div></section>
 <section><h2 class="sec">what happens next</h2><p class="sub"></p>
 <ol class="steps"><li><h3>I read your message</h3><p>And reply with questions about scope or goals.</p></li><li><h3>Short call</h3><p>We agree on scope, timing and rules of engagement.</p></li><li><h3>Proposal</h3><p>A written plan and quote before any testing starts.</p></li></ol></section>
 

@@ -91,6 +91,12 @@ a.item:hover h3{color:var(--a)}a.item:hover h3 .ar{transform:translateX(4px);col
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .chips span{font-size:12px;color:var(--a);background:var(--a2);padding:3px 11px;border-radius:999px;font-weight:500}
 .chips.n span{color:var(--t2);background:var(--card);border:1px solid var(--line)}
+/* contact tiles with icons */
+.cc{display:flex;gap:16px;align-items:flex-start}
+.cc .ico{flex:0 0 42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--a2);color:var(--a);border:1px solid rgba(143,211,199,.25);transition:background .2s,color .2s}
+.cc .ico svg{width:20px;height:20px}
+.cc:hover .ico{background:var(--a);color:#0b0f17}
+.cc h3{word-break:break-word}
 /* grid cards */
 .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 .cards.c3{grid-template-columns:repeat(3,1fr)}
@@ -174,7 +180,7 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);display
 <aside class="side">
   <a class="me" href="index.html"><img src="assets/avatar.jpg" alt="Raghuveer Singh Chouhan"><div><b>@bot2root</b><span>bot2root.com</span></div></a>
   <h1>Raghuveer Singh Chouhan</h1>
-  <div class="role">Red Team Engineer</div>
+  <div class="role">Red Team Engineer · Web Pentester</div>
   <p class="tag">I break web apps, APIs and AI systems on purpose, and turn what I learn into free lessons.</p>
   <span class="status"><i></i>open to engagements</span>
   <ul class="nav"><li><a href="index.html" class=""><span>./</span>home</a></li><li><a href="about.html" class="on"><span>./</span>about</a></li><li><a href="red-team.html" class=""><span>./</span>red-team</a></li><li><a href="pentest.html" class=""><span>./</span>pentest</a></li><li><a href="ai-security.html" class=""><span>./</span>ai-security</a></li><li><a href="learn.html" class=""><span>./</span>learn</a></li><li><a href="contact.html" class=""><span>./</span>contact</a></li></ul>
@@ -185,9 +191,9 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);display
 
 <div class="crumb">~/about <span>$</span></div>
 <h2 class="hero">Hi, I'm Raghuveer. I break things <em>on purpose</em>.</h2>
-<p class="lead">Red team engineer, pentester and bug bounty hunter from India, and the person behind Bot2Root.</p>
+<p class="lead">Red team engineer, <b>web pentester</b> and bug bounty hunter from India, and the person behind Bot2Root.</p>
 <section class="prose" style="margin-top:56px"><h2 class="sec">story</h2><p class="sub"></p>
-<p>My work spans <b>network penetration testing, adversary simulation and bug bounty hunting</b> across web, infrastructure and cloud attack surfaces. The goal is always the same: find the gap before someone with worse intentions does.</p>
+<p>I'm a <b>web application pentester</b> at heart: authentication, access control, business logic and APIs are where I spend most of my testing time. My work also spans <b>network penetration testing, adversary simulation and bug bounty hunting</b> across web, infrastructure and cloud attack surfaces. The goal is always the same: find the gap before someone with worse intentions does.</p>
 <p>Over the last year my focus has moved toward <b>AI security</b>. LLM apps and autonomous agents bring a whole new attack surface: prompt injection, insecure output, agents with too much power. I test these tools first-hand so people know what is real and what is hype.</p>
 <p>I started Bot2Root to make offensive security less intimidating. Every week I publish labs, tool tests and breakdowns for students and junior pentesters, in plain English with a Hinglish heart.</p>
 </section>

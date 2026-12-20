@@ -91,6 +91,12 @@ a.item:hover h3{color:var(--a)}a.item:hover h3 .ar{transform:translateX(4px);col
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .chips span{font-size:12px;color:var(--a);background:var(--a2);padding:3px 11px;border-radius:999px;font-weight:500}
 .chips.n span{color:var(--t2);background:var(--card);border:1px solid var(--line)}
+/* contact tiles with icons */
+.cc{display:flex;gap:16px;align-items:flex-start}
+.cc .ico{flex:0 0 42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--a2);color:var(--a);border:1px solid rgba(143,211,199,.25);transition:background .2s,color .2s}
+.cc .ico svg{width:20px;height:20px}
+.cc:hover .ico{background:var(--a);color:#0b0f17}
+.cc h3{word-break:break-word}
 /* grid cards */
 .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 .cards.c3{grid-template-columns:repeat(3,1fr)}
@@ -174,7 +180,7 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);display
 <aside class="side">
   <a class="me" href="index.html"><img src="assets/avatar.jpg" alt="Raghuveer Singh Chouhan"><div><b>@bot2root</b><span>bot2root.com</span></div></a>
   <h1>Raghuveer Singh Chouhan</h1>
-  <div class="role">Red Team Engineer</div>
+  <div class="role">Red Team Engineer · Web Pentester</div>
   <p class="tag">I break web apps, APIs and AI systems on purpose, and turn what I learn into free lessons.</p>
   <span class="status"><i></i>open to engagements</span>
   <ul class="nav"><li><a href="index.html" class="on"><span>./</span>home</a></li><li><a href="about.html" class=""><span>./</span>about</a></li><li><a href="red-team.html" class=""><span>./</span>red-team</a></li><li><a href="pentest.html" class=""><span>./</span>pentest</a></li><li><a href="ai-security.html" class=""><span>./</span>ai-security</a></li><li><a href="learn.html" class=""><span>./</span>learn</a></li><li><a href="contact.html" class=""><span>./</span>contact</a></li></ul>
