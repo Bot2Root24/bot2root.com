@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bot2root.com/sitemap.xml

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · Bot2Root</title>
+<meta name="description" content="Raghuveer Singh Chouhan (Bot2Root): red team engineer, pentester and AI security researcher.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--mono:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--bg:#0b0f17;--bg2:#0e1420;--card:rgba(148,163,184,.045);--line:rgba(148,163,184,.12);--line2:rgba(148,163,184,.2);--t:#e2e8f0;--t2:#94a3b8;--m:#64748b;--a:#8fd3c7;--a2:rgba(143,211,199,.1)}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--t2);font-family:Geist,-apple-system,system-ui,'Segoe UI',sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(640px circle at var(--x,25%) var(--y,15%),rgba(143,211,199,.055),transparent 45%);z-index:0}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--a);color:#0b0f17}
+.mono,.lab,.nav a,h2.sec{font-family:var(--mono)}
+.shell{position:relative;z-index:1;max-width:1360px;margin:0 auto;padding:0 48px;display:grid;grid-template-columns:300px 1fr;gap:64px}
+/* sidebar */
+.side{position:sticky;top:0;height:100vh;padding:72px 0 48px;display:flex;flex-direction:column}
+.me{display:flex;align-items:center;gap:14px}
+.me img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:1px solid var(--line2)}
+.me b{display:block;color:var(--t);font-weight:500;font-size:15px}
+.me span{font-family:var(--mono);font-size:12px;color:var(--m)}
+.side h1{font-size:34px;line-height:1.1;font-weight:700;color:var(--t);letter-spacing:-.03em;margin:28px 0 8px}
+.side .role{color:var(--t);font-weight:500}
+.side .tag{margin-top:12px;font-size:15px;max-width:290px}
+.status{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-family:var(--mono);font-size:12px;color:var(--t2);border:1px solid var(--line);border-radius:999px;padding:5px 12px 5px 10px}
+.status i{width:7px;height:7px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 3px rgba(74,222,128,.15)}
+.nav{list-style:none;margin-top:40px;display:flex;flex-direction:column;gap:4px}
+.nav a{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--m);padding:5px 0;transition:color .2s}
+.nav a::before{content:"";width:22px;height:1px;background:var(--m);transition:width .25s,background .2s}
+.nav a span{color:var(--line2);transition:color .2s}
+.nav a:hover,.nav a.on{color:var(--t)}
+.nav a:hover::before,.nav a.on::before{width:44px;background:var(--a)}
+.nav a.on span,.nav a:hover span{color:var(--a)}
+.soc{margin-top:auto;display:flex;gap:16px;align-items:center}
+.soc a{color:var(--m);transition:color .2s}.soc a:hover{color:var(--t)}
+/* mobile top bar */
+.top,.mnav{display:none}
+.shell>div{min-width:0}
+/* main */
+main{padding:72px 0 64px;min-width:0}
+.crumb{font-family:var(--mono);font-size:12px;color:var(--a);margin-bottom:14px}
+.crumb span{color:var(--m)}
+h2.hero{font-size:clamp(30px,3.6vw,44px);line-height:1.12;letter-spacing:-.03em;color:var(--t);font-weight:600;max-width:720px}
+h2.hero em{font-style:normal;color:var(--a)}
+.lead{font-size:18px;max-width:640px;margin-top:18px}
+.lead b,p b{color:var(--t);font-weight:500}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 18px;border-radius:10px;font-size:14px;font-weight:500;border:1px solid var(--line2);color:var(--t);transition:border-color .2s,background .2s}
+.btn:hover{border-color:var(--a);background:var(--a2)}
+.btn.p{background:var(--t);color:#0b0f17;border-color:var(--t)}.btn.p:hover{background:#fff}
+section{margin-top:96px;scroll-margin-top:32px}
+h2.sec{font-size:13px;font-weight:500;color:var(--t);letter-spacing:.02em;display:flex;align-items:center;gap:10px}
+h2.sec::before{content:"##";color:var(--m)}
+.sub{color:var(--t2);font-size:15px;margin:6px 0 24px;max-width:600px}
+.prose p{margin-bottom:16px;max-width:680px}
+.intro{display:grid;grid-template-columns:1fr 150px;gap:40px;align-items:start}
+.intro img{width:150px;height:150px;object-fit:cover;border-radius:16px;border:1px solid var(--line2)}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.facts span{font-family:var(--mono);font-size:12px;color:var(--t2);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+.facts span b{color:var(--t);font-weight:500}
+/* terminal */
+.term{margin-top:40px;border:1px solid var(--line);border-radius:14px;background:#0a0e15;overflow:hidden}
+.term .bar{display:flex;align-items:center;gap:7px;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--bg2)}
+.term .bar i{width:10px;height:10px;border-radius:50%;background:#263042}
+.term .bar span{margin-left:8px;font-family:var(--mono);font-size:12px;color:var(--m)}
+.term pre,.term .out{font-family:var(--mono);font-size:13px;line-height:1.85;color:var(--t2);padding:16px 20px;white-space:pre-wrap}
+.term .out{min-height:190px;max-height:260px;overflow:auto;padding-bottom:4px}
+.term .pr{color:var(--a)}.term .w{color:var(--t)}.term .d{color:var(--m)}
+.term .out a{color:var(--t);text-decoration:underline;text-decoration-color:var(--line2);text-underline-offset:3px}
+.term .in{display:flex;gap:10px;padding:4px 20px 14px;font-family:var(--mono);font-size:13px}
+.term .in input{flex:1;background:none;border:0;outline:0;color:var(--t);font:inherit;caret-color:var(--a)}
+.term .hint{display:flex;flex-wrap:wrap;gap:6px;padding:0 20px 16px}
+.term .hint button{font-family:var(--mono);font-size:12px;background:var(--card);border:1px solid var(--line);color:var(--t2);border-radius:6px;padding:3px 10px;cursor:pointer}
+.term .hint button:hover{color:var(--t);border-color:var(--line2)}
+/* items */
+.item{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:20px;margin:0 -20px 6px;border-radius:12px;transition:background .25s}
+a.item:hover,.item.hov:hover{background:var(--card)}
+.item .k{font-family:var(--mono);font-size:12px;color:var(--m);text-transform:uppercase;letter-spacing:.04em;padding-top:3px}
+.item h3{font-size:16px;font-weight:500;color:var(--t);line-height:1.4}
+.item h3 .ar{display:inline-block;transition:transform .2s;margin-left:4px;color:var(--m)}
+a.item:hover h3{color:var(--a)}a.item:hover h3 .ar{transform:translateX(4px);color:var(--a)}
+.item p{font-size:14.5px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chips span{font-size:12px;color:var(--a);background:var(--a2);padding:3px 11px;border-radius:999px;font-weight:500}
+.chips.n span{color:var(--t2);background:var(--card);border:1px solid var(--line)}
+/* grid cards */
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.cards.c3{grid-template-columns:repeat(3,1fr)}
+.card{border:1px solid var(--line);border-radius:14px;padding:20px 20px 22px;background:var(--card);transition:border-color .2s}
+.card:hover{border-color:var(--line2)}
+.card .lab{font-size:11.5px;color:var(--a);letter-spacing:.04em}
+.card h3{font-size:16px;color:var(--t);font-weight:500;margin:8px 0 6px}
+.card p{font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stats div{border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.stats b{display:block;font-size:26px;color:var(--t);font-weight:600;letter-spacing:-.02em}
+.stats span{font-size:13px}
+/* steps */
+.steps{counter-reset:s;border-left:1px solid var(--line);margin-left:6px}
+.steps li{list-style:none;position:relative;padding:0 0 26px 30px}
+.steps li::before{counter-increment:s;content:"0" counter(s);position:absolute;left:-14px;top:0;width:28px;height:28px;border-radius:50%;background:var(--bg);border:1px solid var(--line2);font-family:var(--mono);font-size:11px;color:var(--a);display:grid;place-items:center}
+.steps h3{color:var(--t);font-size:16px;font-weight:500;line-height:1.75}
+.steps p{font-size:14.5px}
+/* carousel */
+.car-h{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:18px}
+.car-h .sub{margin-bottom:0}
+.arrows{display:flex;gap:8px;flex-shrink:0}
+.arrows button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line2);background:var(--bg2);color:var(--t);display:grid;place-items:center;cursor:pointer;transition:border-color .2s,background .2s,opacity .2s}
+.arrows button:hover:not(:disabled){border-color:var(--a);background:var(--a2)}
+.arrows button:disabled{opacity:.3;cursor:default}
+.track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding-bottom:4px;mask-image:linear-gradient(90deg,#000 88%,transparent)}
+.track::-webkit-scrollbar{display:none}
+.track>a{scroll-snap-align:start;flex:0 0 auto}
+.v{width:272px}
+.v img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;border:1px solid var(--line);display:block;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .2s}
+.v:hover img{transform:translateY(-3px);border-color:var(--line2)}
+.v .lab{display:block;font-size:11.5px;color:var(--m);margin:12px 0 4px}
+.v h4{font-size:14.5px;color:var(--t);font-weight:500;line-height:1.4}
+.r{width:170px}
+.r img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;border:1px solid var(--line);display:block;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.r:hover img{transform:translateY(-3px)}
+.r h4{font-size:13.5px;color:var(--t);font-weight:500;line-height:1.35;margin-top:10px}
+.ch{border:1px solid var(--line2);border-radius:12px;background:linear-gradient(160deg,rgba(143,211,199,.09),rgba(148,163,184,.03));display:flex;flex-direction:column;justify-content:space-between;padding:20px;transition:border-color .2s}
+.ch:hover{border-color:var(--a)}
+.ch.v{aspect-ratio:auto;height:auto;min-height:153px}
+.chv{width:272px}.chr{width:170px;aspect-ratio:9/16}
+.ch .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--t);color:#0b0f17}
+.ch b{display:block;color:var(--t);font-size:17px;font-weight:600;margin-top:14px}
+.ch span{font-size:13px}
+.ch .go{font-family:var(--mono);font-size:12px;color:var(--a);margin-top:12px}
+/* cta */
+.cta{margin-top:96px;border:1px solid var(--line);border-radius:18px;padding:36px;background:linear-gradient(135deg,rgba(143,211,199,.07),transparent 60%);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.cta h3{font-size:24px;color:var(--t);font-weight:600;letter-spacing:-.02em;line-height:1.25;max-width:440px}
+.cta p{font-size:14.5px;margin-top:6px}
+/* form */
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:680px}
+form .full{grid-column:1/-1}
+label{display:block;font-family:var(--mono);font-size:12px;color:var(--m);margin-bottom:6px}
+input,select,textarea{width:100%;background:var(--bg2);border:1px solid var(--line2);border-radius:10px;color:var(--t);font:inherit;font-size:15px;padding:11px 14px;outline:0;transition:border-color .2s}
+input:focus,select:focus,textarea:focus{border-color:var(--a)}
+textarea{min-height:140px;resize:vertical}
+.note{font-size:13px;color:var(--m)}
+footer{margin-top:96px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-family:var(--mono);font-size:12px;color:var(--m)}
+@media(max-width:1100px){.shell{grid-template-columns:250px 1fr;gap:48px;padding:0 32px}.side h1{font-size:28px}.cards.c3{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){
+ .shell{grid-template-columns:1fr;gap:0;padding:0 22px}
+ .side{position:static;height:auto;padding:36px 0 0}
+ .side h1{font-size:34px;margin-top:22px}
+ .nav{flex-direction:row;flex-wrap:wrap;gap:6px;margin-top:24px}
+ .nav a{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:12.5px}
+ .nav a::before{display:none}
+ .nav a.on{border-color:var(--a);color:var(--t)}
+ .soc{margin-top:20px}
+ body:not(.p-home) .side .tag,body:not(.p-home) .side .status{display:none}
+ body:not(.p-home) .side h1{font-size:24px;margin-top:16px}
+ main{padding-top:48px;border-top:1px solid var(--line);margin-top:28px}
+ .cards,.cards.c3{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}
+ .item{grid-template-columns:1fr;gap:4px}
+ form{grid-template-columns:1fr}
+ .intro{grid-template-columns:1fr}.intro img{display:none}
+}
+</style>
+</head>
+<body class="p-404">
+<div class="shell">
+<aside class="side">
+  <a class="me" href="index.html"><img src="assets/face-square.jpg" alt=""><div><b>@bot2root</b><span>bot2root.com</span></div></a>
+  <h1>Raghuveer Singh Chouhan</h1>
+  <div class="role">Red Team Engineer</div>
+  <p class="tag">I break web apps, APIs and AI systems on purpose, and turn what I learn into free lessons.</p>
+  <span class="status"><i></i>open to engagements</span>
+  <ul class="nav"><li><a href="index.html" class=""><span>./</span>home</a></li><li><a href="about.html" class=""><span>./</span>about</a></li><li><a href="red-team.html" class=""><span>./</span>red-team</a></li><li><a href="pentest.html" class=""><span>./</span>pentest</a></li><li><a href="ai-security.html" class=""><span>./</span>ai-security</a></li><li><a href="learn.html" class=""><span>./</span>learn</a></li><li><a href="contact.html" class=""><span>./</span>contact</a></li></ul>
+  <div class="soc"><a href="https://github.com/Bot2Root24" aria-label="GitHub"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a><a href="https://www.linkedin.com/in/bot2root/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11Z"/></svg></a><a href="https://www.youtube.com/@Bot2Root" aria-label="YouTube"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.8 15.1V8.9l5.4 3.1-5.4 3.1Z"/></svg></a><a href="https://www.instagram.com/bot2root" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a><a href="mailto:contact@bot2root.com" aria-label="Email"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg></a></div>
+</aside>
+<div>
+<main>
+
+<div class="crumb">~/404 <span>$</span></div>
+<h2 class="hero">This page doesn't exist. <em>Yet.</em></h2>
+<div class="term"><div class="bar"><i></i><i></i><i></i><span>bot2root@root: ~</span></div>
+<pre><span class="pr">❯</span> <span class="w">cat this-page</span>
+<span class="d">cat: this-page: No such file or directory</span>
+<span class="pr">❯</span> <span class="w">ls</span>
+<a href="index.html">home/</a>  <a href="about.html">about/</a>  <a href="red-team.html">red-team/</a>  <a href="pentest.html">pentest/</a>  <a href="contact.html">contact/</a></pre></div>
+<div class="btns"><a class="btn p" href="index.html">Back home</a></div>
+
+<footer><span>© 2026 Raghuveer Singh Chouhan · Bot2Root</span><span>see the gap before it's exploited</span></footer>
+</main>
+</div>
+</div>
+<script>
+document.addEventListener('pointermove',e=>{document.body.style.setProperty('--x',e.clientX+'px');document.body.style.setProperty('--y',e.clientY+'px')});
+document.querySelectorAll('[data-car]').forEach(w=>{const t=w.querySelector('.track'),[p,n]=w.querySelectorAll('.arrows button');
+ const step=()=>Math.max(t.clientWidth*.8,240);const upd=()=>{p.disabled=t.scrollLeft<4;n.disabled=t.scrollLeft+t.clientWidth>=t.scrollWidth-4};
+ p.onclick=()=>t.scrollBy({left:-step()});n.onclick=()=>t.scrollBy({left:step()});t.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();});
+const mb=document.querySelector('.top button'),mn=document.querySelector('.mnav');if(mb)mb.onclick=()=>mn.classList.toggle('open');
+const T=document.querySelector('[data-term]');
+if(T){const out=T.querySelector('.out'),inp=T.querySelector('input');
+ const pages={about:'about.html','red-team':'red-team.html',redteam:'red-team.html',pentest:'pentest.html','ai-security':'ai-security.html',ai:'ai-security.html',learn:'learn.html',contact:'contact.html',home:'index.html'};
+ const R={help:'<span class="d">commands:</span> whoami  ls  cd &lt;page&gt;  focus  socials  clear',
+ whoami:'<span class="w">Raghuveer Singh Chouhan</span> <span class="d">(@bot2root)</span>\nred team engineer · pentester · bug bounty hunter · india',
+ ls:'<a href="about.html">about/</a>  <a href="red-team.html">red-team/</a>  <a href="pentest.html">pentest/</a>  <a href="ai-security.html">ai-security/</a>  <a href="learn.html">learn/</a>  <a href="contact.html">contact/</a>',
+ focus:'network   <span class="d">internal · external · pci</span>\nweb/api   <span class="d">auth bypass · logic flaws · injection</span>\nai/llm    <span class="d">prompt injection · agents · llm output</span>\nred team  <span class="d">adversary simulation</span>',
+ socials:'youtube    <a href="https://www.youtube.com/@Bot2Root">@Bot2Root</a>\ninstagram  <a href="https://www.instagram.com/bot2root">@bot2root</a>\nlinkedin   <a href="https://www.linkedin.com/in/bot2root/">in/bot2root</a>\ngithub     <a href="https://github.com/Bot2Root24">Bot2root</a>'};
+ const esc=s=>s.replace(/[<>&]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;'}[c]));
+ const p=h=>{out.insertAdjacentHTML('beforeend',h+'\n');out.scrollTop=out.scrollHeight};
+ function run(c){c=c.trim();const l=c.toLowerCase();p('<span class="pr">❯</span> <span class="w">'+esc(c)+'</span>');
+  if(l==='clear'){out.innerHTML='';return}
+  if(l.startsWith('cd ')){const k=l.slice(3).replace(/[\/.]/g,'');if(pages[k]){p('<span class="d">opening '+k+'…</span>');setTimeout(()=>location.href=pages[k],450)}else p('<span class="d">no such page: '+esc(k)+' · try ls</span>');return}
+  p(R[l]||'<span class="d">command not found: '+esc(c)+' · try help</span>')}
+ T.querySelectorAll('.hint button').forEach(b=>b.onclick=()=>run(b.dataset.c||b.textContent));
+ inp.addEventListener('keydown',e=>{if(e.key==='Enter'&&inp.value.trim()){run(inp.value);inp.value=''}});
+ const wait=ms=>new Promise(r=>setTimeout(r,ms));
+ (async()=>{for(const s of['whoami','ls']){const t=document.createElement('span');out.appendChild(t);for(let i=1;i<=s.length;i++){t.innerHTML='<span class="pr">❯</span> <span class="w">'+s.slice(0,i)+'</span>';await wait(65)}t.remove();run(s);await wait(380)}p('<span class="d">try: cd red-team</span>')})();}
+const F=document.querySelector('form[data-mail]');
+if(F)F.onsubmit=e=>{e.preventDefault();const d=new FormData(F);const s=encodeURIComponent('['+d.get('type')+'] '+d.get('name'));const b=encodeURIComponent(d.get('message')+'\n\n— '+d.get('name')+' ('+d.get('email')+')');location.href='mailto:contact@bot2root.com?subject='+s+'&body='+b};
+</script>
+</body>
+</html>
